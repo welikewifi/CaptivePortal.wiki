@@ -1,0 +1,4 @@
+Welcome to the CaptivePortal wiki!
+
+# Summary
+Router should look up [time-set: 5 minutes] for images (Promo and Campaign) and variables setup to keep up to date the advertising and logos/images on the captive portal. Images should be assigned according to the cookie (ie: cookie=1, background-image=/1.jpg or background-image=/1.gif). Image should be loaded whether it is a .jpeg or a .gif [or function]. The variables and in the HTMLs should be replaced by the .js file, including links and Piwik variables for campaign or promo. Piwick code and Google Analytics code are present in every html file (login.html, html2.html, left-side.html and right-side.html) or in the respective .js files.
